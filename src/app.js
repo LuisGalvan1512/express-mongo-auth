@@ -7,6 +7,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.get('/', (req, res) => res.json({ message: 'API running' }));
 app.use('/api/users', userRoutes);
 
 app.use((err, req, res, next) => {
